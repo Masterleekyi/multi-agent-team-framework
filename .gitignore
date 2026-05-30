@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# PM Agent runtime knowledge storage (project-specific, not part of skeleton)
+.claude/knowledge/decisions/*.md
+.claude/knowledge/tasks/*.md
+.claude/knowledge/contracts/*.md
+.claude/knowledge/risks.md

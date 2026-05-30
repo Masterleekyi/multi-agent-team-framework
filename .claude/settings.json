@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git:status)",
+      "Bash(git:diff)",
+      "Bash(git:log)",
+      "Bash(git:add *)",
+      "Bash(git:commit *)",
+      "Bash(npm:run *)",
+      "Bash(npm:test*)",
+      "Bash(npm:run:*)",
+      "Bash(yarn:*)",
+      "Bash(pnpm:*)",
+      "Bash(npx:*)",
+      "Bash(tsc:*)",
+      "Bash(eslint:*)",
+      "Bash(prettier:*)",
+      "Bash(jest:*)",
+      "Bash(vitest:*)",
+      "Bash(pytest:*)",
+      "Bash(go:build)",
+      "Bash(go:test)",
+      "Bash(go:vet)",
+      "Bash(cargo:build)",
+      "Bash(cargo:test)",
+      "Bash(cargo:clippy)"
+    ],
+    "defaultMode": "acceptEdits"
+  },
+  "agents": {
+    "dev": {
+      "allowedPaths": ["src/", "lib/", "app/", "components/", "utils/", "hooks/", "services/", "types/", "pages/", "layouts/", "modules/", "common/", "core/"],
+      "blockedPaths": [".env", ".env.*", "*.secret*", "*.key", "*.pem", "package.json", "package-lock.json", "yarn.lock", "pnpm-lock.yaml", "tsconfig.json", ".eslintrc*", ".prettierrc*", "vite.config.*", "webpack.config.*", "next.config.*", "docker-compose*.yml", "Dockerfile", ".claude/", ".github/", ".gitlab-ci.yml"]
+    }
+  }
+}
